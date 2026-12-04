@@ -27,7 +27,7 @@ Language : Rust
 Build tool : Cargo
 
 ## Project structure
-
+```txt
 rs_text_statistics
 ├── Cargo.lock
 ├── Cargo.toml
@@ -38,6 +38,7 @@ rs_text_statistics
 │ │ └── stop_words.rs
 │ └── main.rs
 └── target // .gitignore
+```
 
 ## Requirements
 
